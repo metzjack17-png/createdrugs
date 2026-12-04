@@ -1,0 +1,66 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtobacco:cured_tobacco_leaf"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "createtobacco:cedar_cigar",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtobacco:incomplete_cedar_cigar"
+        },
+        {
+          "item": "minecraft:spruce_log"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtobacco:incomplete_cedar_cigar",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtobacco:incomplete_cedar_cigar"
+        },
+        {
+          "item": "createtobacco:cured_tobacco_leaf"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtobacco:incomplete_cedar_cigar",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtobacco:incomplete_cedar_cigar"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtobacco:incomplete_cedar_cigar",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtobacco:incomplete_cedar_cigar"
+  }
+}

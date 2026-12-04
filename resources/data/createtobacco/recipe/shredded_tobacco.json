@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "ingredients": [
+    {
+      "item": "createtobacco:cured_tobacco_leaf"
+    }
+  ],
+  "processing_time": 50,
+  "results": [
+    {
+      "id": "createtobacco:shredded_tobacco",
+      "count": 1
+    }
+  ]
+}

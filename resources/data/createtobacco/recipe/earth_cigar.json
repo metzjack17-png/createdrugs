@@ -1,0 +1,71 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "createtobacco:cured_tobacco_leaf"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "id": "createtobacco:earth_cigar",
+      "count": 1
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtobacco:incomplete_earth_cigar"
+        },
+        [
+          {
+            "item": "minecraft:dirt"
+          },
+          {
+            "item": "minecraft:moss_block"
+          }
+        ]
+      ],
+      "results": [
+        {
+          "id": "createtobacco:incomplete_earth_cigar",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "createtobacco:incomplete_earth_cigar"
+        },
+        {
+          "item": "createtobacco:cured_tobacco_leaf"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtobacco:incomplete_earth_cigar",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "createtobacco:incomplete_earth_cigar"
+        }
+      ],
+      "results": [
+        {
+          "id": "createtobacco:incomplete_earth_cigar",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "transitional_item": {
+    "id": "createtobacco:incomplete_earth_cigar"
+  }
+}
